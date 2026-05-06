@@ -1,0 +1,20 @@
+# Write a program to store seven fruits in a list entered by the user
+fruts = []
+l1 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l1)
+l2 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l2)
+l3 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l3)
+l4 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l4)
+l5 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l5)
+l6 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l6)
+l7 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l7)
+l8 = (input("Enter the number of fruits you want to add: "))
+append = fruts.append(l8)
+print(fruts)
+
